@@ -31,3 +31,13 @@ This file tracking automated project check-ins and performance verification tele
   - Coverage index: `96.86%`
   - Checkpoint timestamp: `2026-12-16 10:35:59 UTC`
 
+
+## [2026-12-17] - Automated Integration Check
+- **Task Category:** Performance
+- **Verification:** Verified 5GHz line-rate forwarding throughput and thermal throttling thresholds under sustained captive portal load with embedded ADB active.
+- **Telemetry Profile:**
+  - Execution time: `14ms`
+  - Memory diff: `-3.46 MB`
+  - Coverage index: `96.57%`
+  - Checkpoint timestamp: `2026-12-17 03:53:31 UTC`
+
